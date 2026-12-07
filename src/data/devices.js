@@ -1,0 +1,118 @@
+/**
+ * Supported devices.
+ * Flixtro streams inside player apps: a device counts as supported when a
+ * compatible player exists for it. `supported: false` hides it everywhere.
+ */
+export const devices = [
+  {
+    slug: 'firestick',
+    name: 'Amazon Fire TV & Firestick',
+    short: 'Firestick',
+    seoName: 'Firestick & Fire TV',
+    group: 'tv',
+    icon: 'stick',
+    store: 'Amazon Appstore',
+    summary: 'Push the stick into a free HDMI port, add a player from the Amazon Appstore and enter your [Xtream or M3U login](/support/getting-started/#login-types). The fastest fix for an older TV without apps.',
+    supported: true,
+  },
+  {
+    slug: 'android-tv',
+    name: 'Android TV & Google TV',
+    short: 'Android TV',
+    group: 'tv',
+    icon: 'tv',
+    store: 'Google Play Store',
+    summary: 'Sets from Sony, TCL, Hisense and Philips, plus Chromecast with Google TV and NVIDIA Shield, take players from Google Play, the same store used on [Android phones](/installation/android/).',
+    supported: true,
+  },
+  {
+    slug: 'samsung-tv',
+    name: 'Samsung Smart TV',
+    short: 'Samsung TV',
+    group: 'tv',
+    icon: 'tv',
+    store: 'Samsung Apps (Smart Hub)',
+    summary: 'Current Tizen models need no extra hardware: pick a player in Samsung Apps and sign in. [LG TVs](/installation/lg-tv/) work in nearly the same way.',
+    supported: true,
+  },
+  {
+    slug: 'lg-tv',
+    name: 'LG Smart TV',
+    short: 'LG TV',
+    group: 'tv',
+    icon: 'tv',
+    store: 'LG Content Store',
+    summary: 'webOS televisions install a player from the LG Content Store and run Flixtro by themselves, much like [Samsung TVs](/installation/samsung-tv/).',
+    supported: true,
+  },
+  {
+    slug: 'apple-tv',
+    name: 'Apple TV',
+    short: 'Apple TV',
+    group: 'tv',
+    icon: 'box',
+    store: 'App Store',
+    summary: 'tvOS players and the Siri Remote give a tidy living-room setup, and many of the same apps also run on [iPhone and iPad](/installation/iphone/).',
+    supported: true,
+  },
+  {
+    slug: 'mag',
+    name: 'MAG set-top boxes',
+    short: 'MAG box',
+    seoName: 'MAG Box',
+    group: 'tv',
+    icon: 'box',
+    store: null,
+    summary: 'No app needed: send us the MAC address printed under the box, then enter the portal address in its settings. The [login types answer](/support/getting-started/#login-types) explains portals.',
+    supported: true,
+  },
+  {
+    slug: 'iphone',
+    name: 'iPhone & iPad',
+    short: 'iPhone & iPad',
+    group: 'mobile',
+    icon: 'phone',
+    store: 'App Store',
+    summary: 'Take live TV along on iOS and iPadOS, then throw it to the big screen with [Apple TV](/installation/apple-tv/) or AirPlay once you are home.',
+    supported: true,
+  },
+  {
+    slug: 'android',
+    name: 'Android phones & tablets',
+    short: 'Android mobile',
+    seoName: 'Android Phone & Tablet',
+    group: 'mobile',
+    icon: 'tablet',
+    store: 'Google Play Store',
+    summary: 'Galaxy, Pixel, Xiaomi and other Android devices use the same players as [Android TV](/installation/android-tv/), so a single login serves both.',
+    supported: true,
+  },
+  {
+    slug: 'windows',
+    name: 'Windows PC',
+    short: 'Windows',
+    group: 'computer',
+    icon: 'laptop',
+    store: 'Microsoft Store',
+    summary: 'Watch at your desk through a Microsoft Store player, or load your [M3U playlist](/support/getting-started/#login-types) into a desktop player like VLC.',
+    supported: true,
+  },
+  {
+    slug: 'mac',
+    name: 'Mac',
+    short: 'Mac',
+    group: 'computer',
+    icon: 'laptop',
+    store: 'Mac App Store',
+    summary: 'On a MacBook or iMac, choose a native player from the Mac App Store or use VLC, as you would on [Windows](/installation/windows/).',
+    supported: true,
+  },
+];
+
+export const deviceGroups = [
+  { id: 'tv', label: 'Televisions, sticks and boxes' },
+  { id: 'mobile', label: 'Phones and tablets' },
+  { id: 'computer', label: 'Desktops and laptops' },
+];
+
+export const supportedDevices = () => devices.filter((d) => d.supported);

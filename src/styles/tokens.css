@@ -1,0 +1,61 @@
+/* Flixtro design tokens: white canvas, solid blue primary, orange accent, 8-10px corners, no gradients or glows */
+:root {
+  --bg: #ffffff;
+  --bg-2: #f3f6fb;
+  --bg-3: #e8edf6;
+  --panel: #ffffff;
+  --panel-2: #f8fafc;
+  --field: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #eef2f8;
+  --border: #dbe2ee;
+  --border-strong: #b9c4d6;
+
+  --text: #0f172a;
+  --text-2: #334155;
+  --muted: #475569;
+  --link: #1d4ed8;
+
+  --c1: #1d4ed8;
+  --c1-deep: #1e3a8a;
+  --c2: #ea580c;
+  --c2-ink: #c2410c;
+  --c3: #1d4ed8;
+  --c3-soft: #eaf0ff;
+  --ink: #0f172a;
+  --night: #0f1b3d;
+  --wa: #25d366;
+  --wa-hover: #3ee07c;
+  --wa-ink: #0b6b3a;
+  --danger: #b3261e;
+  --warn: #9a6400;
+
+  --grad: #1d4ed8;
+  --grad-warm: #ea580c;
+  --grad-text: #1d4ed8;
+  --grad-aurora: #f3f6fb;
+  --shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --glow: none;
+  --lift: 0 2px 6px rgba(15, 23, 42, 0.08);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 4px;
+  --r-sm: 6px;
+  --r: 8px;
+  --r-lg: 10px;
+  --r-pill: 8px;
+
+  --container: 1180px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: ease;
+  --ease-out: ease;
+  --dur: 0.3s;
+  --dur-fast: 0.15s;
+
+  color-scheme: light;
+}
